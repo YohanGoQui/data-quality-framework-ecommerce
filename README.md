@@ -79,16 +79,22 @@ Cálculo de métricas de calidad
 Cálculo de Data Quality Score global
 
 ## 📁 Estructura del proyecto
+
+```text
 data-quality-framework-ecommerce/
 
-data/
-    raw/
-        _data olist e-commerce_
-    dirty_orders_dataset.csv
+│
+├── data/
+│   ├── raw/
+│   │   └── olist e-commerce dataset files
+│   │
+│   └── dirty_orders_dataset.csv
+│
+├── python/
+│   ├── data_quality_analysis.ipynb
+│   └── merge_files.py
+│
+├── requirements.txt
+└── README.md
+```
 
-python/
-    data_quality_analysis.ipynb
-    merge_files.py
-
-README.md
-requirements.txt
